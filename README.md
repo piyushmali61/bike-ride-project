@@ -163,7 +163,7 @@ To ensure your phone's battery lasts throughout long touring days without draini
 
 ---
 
-## 📱 User Interface Preview
+## 📱 User Interface Preview,.,.,.,.,,////
 
 <div align="center">
   <img src="assets/images/app_ui_preview.png" alt="AstraRide Mobile UI" width="380" style="border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.8);" />
